@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { SiGithub, SiLeetcode, SiLinkedin, SiNpm, SiX } from "react-icons/si";
+import { FaLinkedin } from "react-icons/fa6";
+import { SiGithub, SiLeetcode, SiNpm, SiX } from "react-icons/si";
 import ButtonContainer from "@/components/ButtonContainer";
 import EmailCTA from "@/components/utility/email-cta";
 import {
@@ -57,7 +58,7 @@ export default function Footer() {
               })
             }
           >
-            <SiLinkedin className="text-accent transition-colors duration-150 hover:text-accent-foreground" />
+            <FaLinkedin className="text-accent transition-colors duration-150 hover:text-accent-foreground" />
           </Link>
           <Link
             href={X_URL}
