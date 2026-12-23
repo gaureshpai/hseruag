@@ -7,7 +7,7 @@ export const EXPERIENCE: ExperienceShowcaseListItemProps[] = [
     date: "September 2026 - Present",
     location: "Onsite",
     description:
-      "Built AI-assisted questionnaire review workflows, including on-demand execution, retry controls, and review state management for market research teams.\nDeveloped question-level AI findings, permission-aware client views, threaded feedback, and document exports, while improving Word processing and cross-module questionnaire handoffs.",
+      "Built AI-assisted questionnaire review workflows, including on-demand execution, retry controls, and review state management for market research teams.\nImproved AI-powered questionnaire issue detection from 65% to 81% in benchmark evaluations and removed document length restrictions.\nDeveloped question-level AI findings, permission-aware client views, threaded feedback, and document exports, while improving Word processing and cross-module questionnaire handoffs.",
   },
   {
     title: "Founding Engineer / Software Engineer",
